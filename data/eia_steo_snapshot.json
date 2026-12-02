@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "fetched_at": "2026-11-18T16:20:23+00:00",
+  "fetched_at": "2026-12-02T01:46:30+00:00",
   "source": "EIA bulk archive https://api.eia.gov/bulk/STEO.zip",
   "tool": "tools/refresh_eia.py"
  },
